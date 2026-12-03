@@ -25,7 +25,7 @@
         <figcaption>CPU</figcaption>
       </figure>
     </section>
-    <h2>{{ result_message }}</h2>
+    {% if is_win %}<h2 class="win-message">{{ result_message }}</h2>{% else %}<h2>{{ result_message }}</h2>{% endif %}
     <button type="button" onclick="window.history.back(); return false;">戻る</button>
   </main>
 </body>
