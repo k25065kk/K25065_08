@@ -16,6 +16,10 @@ def janken():
     return render_template('janken_form.html')
 
 
+@app.route('/uranai')
+def uranai():
+    return render_template('uranai_form.html')
+
 @app.route('/janken/play', methods=['POST'])
 def janken_play():
     name = request.form.get('name')
