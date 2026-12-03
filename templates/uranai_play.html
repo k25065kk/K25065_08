@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>占い結果</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='uranai.css') }}">
+</head>
+<body>
+  <main class="fortune-card result-card">
+    <p class="eyebrow">YOUR DAILY FORTUNE</p>
+    <h1>占い結果</h1>
+    {% if input_error %}
+      <p class="fortune-rank error-rank">1</p>
+      <p class="fortune-message">入力不備で占えませんでした</p>
+    {% else %}
+      <p class="for-name">{{ name }} さん</p>
+      <p class="fortune-rank rank-{{ rank }}">{{ rank }}<span> / 5</span></p>
+      <p class="fortune-message">{{ message }}</p>
+    {% endif %}
+    <a class="primary-link" href="/uranai">もう一度占う</a>
+    <a class="back-link" href="/">トップへ戻る</a>
+  </main>
+</body>
+</html>
