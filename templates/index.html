@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第8回 個人課題</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='site.css') }}">
+</head>
+<body class="home-page">
+  <main class="home-card">
+    <p class="eyebrow">FLASK / PRACTICE 08</p>
+    <h1>第8回 個人課題</h1>
+    <p class="intro">じゃんけんと、今日の運勢を試してみましょう。</p>
+    <nav aria-label="アプリ一覧">
+      <a class="app-link janken-link" href="/janken"><span>01</span><strong>じゃんけんゲーム</strong><small>接待モードつき</small></a>
+      <a class="app-link uranai-link" href="/uranai"><span>02</span><strong>今日の占い</strong><small>名前と生年月日から占います</small></a>
+    </nav>
+  </main>
+</body>
+</html>
